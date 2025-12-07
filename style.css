@@ -1,0 +1,17 @@
+/*
+Theme Name: Iconicpages
+Theme URI: https://iconicpages.com
+Author: Iconicpages Team
+Author URI: https://iconicpages.com
+Description: A modern, glassmorphism-inspired WordPress theme for digital marketing agencies. Features beautiful animations, responsive design, and a data-driven approach to design.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: iconicpages
+Tags: business, agency, marketing, portfolio, blog, custom-menu, featured-images, threaded-comments, translation-ready
+*/
+
+/* Import main stylesheet */
+@import url('assets/css/main.css');
+
+

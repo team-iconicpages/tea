@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Iconicpages</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Limelight&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <header class="fixed w-full z-50 top-4 left-0 px-4 md:px-8">
+        <nav id="navbar" class="glass rounded-2xl shadow-lg mx-auto max-w-7xl transition-all duration-300 ease-out">
+            <div class="max-w-7xl mx-auto px-4 py-3 md:py-4 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <a href="index.html">
+                        <img src="./assets/images/logo.png" alt="Iconicpages" class="h-10">
+                    </a>
+                </div>
+
+                <ul class="hidden md:flex items-center gap-6 text-sm font-medium">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="flex items-center gap-3">
+                    <a href="contact.html" class="hidden md:inline-flex items-center px-5 py-2 rounded-full glass-strong text-white text-sm font-semibold hover:shadow-lg transition duration-300">Get Started</a>
+
+                    <button id="hamburger" class="md:hidden p-2 rounded-lg glass text-gray-700"
+                        aria-label="Toggle menu">
+                        <svg id="hamburger-svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path class="hamburger-line" d="M4 7H20" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                            <path class="hamburger-line" d="M4 12H20" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                            <path class="hamburger-line" d="M4 17H20" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div id="mobileMenu" class="hidden md:hidden">
+                <div class="px-4 pb-6">
+                    <ul class="flex flex-col gap-4 pt-2 text-base font-medium text-gray-700">
+                        <li><a href="index.html" class="block py-2 hover:text-blue-600">Home</a></li>
+                        <li><a href="services.html" class="block py-2 hover:text-blue-600">Services</a></li>
+                        <li><a href="about.html" class="block py-2 hover:text-blue-600">About</a></li>
+                        <li><a href="portfolio.html" class="block py-2 hover:text-blue-600">Portfolio</a></li>
+                        <li><a href="blog.html" class="block py-2 hover:text-blue-600">Blog</a></li>
+                        <li><a href="contact.html" class="block py-2 hover:text-blue-600">Contact</a></li>
+                    </ul>
+                    <div class="mt-4">
+                        <a href="index.html#contact"
+                            class="inline-flex w-full justify-center items-center px-4 py-2 rounded-full glass-strong text-white text-sm font-semibold hover:shadow-lg transition duration-300">Get
+                            Started</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 md:pt-40 pb-12 md:pb-20 bg-gradient-to-br from-blue-50 to-indigo-50">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 text-center">
+            <h1 class="text-4xl md:text-5xl lg:text-7xl font-heading mb-4 md:mb-6 gradient-text">Our Blog</h1>
+            <p class="text-base md:text-xl text-gray-600 max-w-3xl mx-auto px-4">
+                Insights, tips, and latest trends in digital marketing, web development, and design.
+            </p>
+        </div>
+    </section>
+
+    <!-- Blog Content -->
+    <section class="py-12 md:py-20 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 md:px-6">
+            <div class="grid lg:grid-cols-3 gap-8 lg:gap-12">
+                <!-- Main Blog Posts -->
+                <div class="lg:col-span-2">
+                    <!-- Featured Post -->
+                    <article class="glass rounded-2xl overflow-hidden mb-8 hover:shadow-xl transition-shadow duration-300">
+                        <div class="relative h-64 md:h-80 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                                alt="Featured Blog Post" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-4 left-4">
+                                <span class="bg-[#1B3E98] text-white px-4 py-2 rounded-full text-sm font-semibold">Featured</span>
+                            </div>
+                        </div>
+                        <div class="p-6 md:p-8">
+                            <div class="flex items-center gap-4 text-sm text-gray-500 mb-4">
+                                <span class="flex items-center gap-2">
+                                    <i class="fas fa-calendar-alt text-[#1B3E98]"></i>
+                                    January 15, 2025
+                                </span>
+                                <span class="flex items-center gap-2">
+                                    <i class="fas fa-user text-[#1B3E98]"></i>
+                                    Admin
+                                </span>
+                                <span class="flex items-center gap-2">
+                                    <i class="fas fa-tag text-[#1B3E98]"></i>
+                                    Digital Marketing
+                                </span>
+                            </div>
+                            <h2 class="text-2xl md:text-3xl font-heading mb-4 text-[#1B3E98]">
+                                <a href="#" class="hover:text-[#4A90E2] transition">10 Digital Marketing Trends to Watch in 2025</a>
+                            </h2>
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                Discover the latest digital marketing trends that will shape the industry in 2025. From AI-powered campaigns to voice search optimization, learn what strategies will drive success.
+                            </p>
+                            <a href="#"
+                                class="inline-flex items-center gap-2 text-[#1B3E98] font-semibold hover:text-[#4A90E2] transition">
+                                Read More
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Blog Posts Grid -->
+                    <div class="grid md:grid-cols-2 gap-6 md:gap-8">
+                        <!-- Blog Post 1 -->
+                        <article class="glass rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Blog Post" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center gap-3 text-xs text-gray-500 mb-3">
+                                    <span><i class="fas fa-calendar-alt text-[#1B3E98]"></i> Jan 12, 2025</span>
+                                    <span><i class="fas fa-tag text-[#1B3E98]"></i> Web Development</span>
+                                </div>
+                                <h3 class="text-xl font-heading mb-3 text-[#1B3E98]">
+                                    <a href="#" class="hover:text-[#4A90E2] transition">Building Responsive Websites in 2025</a>
+                                </h3>
+                                <p class="text-sm text-gray-600 mb-4 leading-relaxed">
+                                    Learn the best practices for creating responsive websites that work seamlessly across all devices.
+                                </p>
+                                <a href="#" class="text-sm text-[#1B3E98] font-semibold hover:text-[#4A90E2] transition">
+                                    Read More →
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post 2 -->
+                        <article class="glass rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Blog Post" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center gap-3 text-xs text-gray-500 mb-3">
+                                    <span><i class="fas fa-calendar-alt text-[#1B3E98]"></i> Jan 10, 2025</span>
+                                    <span><i class="fas fa-tag text-[#1B3E98]"></i> UI/UX Design</span>
+                                </div>
+                                <h3 class="text-xl font-heading mb-3 text-[#1B3E98]">
+                                    <a href="#" class="hover:text-[#4A90E2] transition">The Future of UI/UX Design</a>
+                                </h3>
+                                <p class="text-sm text-gray-600 mb-4 leading-relaxed">
+                                    Explore emerging UI/UX design trends and how they're transforming user experiences.
+                                </p>
+                                <a href="#" class="text-sm text-[#1B3E98] font-semibold hover:text-[#4A90E2] transition">
+                                    Read More →
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post 3 -->
+                        <article class="glass rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Blog Post" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center gap-3 text-xs text-gray-500 mb-3">
+                                    <span><i class="fas fa-calendar-alt text-[#1B3E98]"></i> Jan 8, 2025</span>
+                                    <span><i class="fas fa-tag text-[#1B3E98]"></i> SEO</span>
+                                </div>
+                                <h3 class="text-xl font-heading mb-3 text-[#1B3E98]">
+                                    <a href="#" class="hover:text-[#4A90E2] transition">SEO Strategies for 2025</a>
+                                </h3>
+                                <p class="text-sm text-gray-600 mb-4 leading-relaxed">
+                                    Master the latest SEO techniques to improve your website's search engine rankings.
+                                </p>
+                                <a href="#" class="text-sm text-[#1B3E98] font-semibold hover:text-[#4A90E2] transition">
+                                    Read More →
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Blog Post 4 -->
+                        <article class="glass rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Blog Post" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center gap-3 text-xs text-gray-500 mb-3">
+                                    <span><i class="fas fa-calendar-alt text-[#1B3E98]"></i> Jan 5, 2025</span>
+                                    <span><i class="fas fa-tag text-[#1B3E98]"></i> Social Media</span>
+                                </div>
+                                <h3 class="text-xl font-heading mb-3 text-[#1B3E98]">
+                                    <a href="#" class="hover:text-[#4A90E2] transition">Social Media Marketing Best Practices</a>
+                                </h3>
+                                <p class="text-sm text-gray-600 mb-4 leading-relaxed">
+                                    Learn how to create engaging social media campaigns that drive results.
+                                </p>
+                                <a href="#" class="text-sm text-[#1B3E98] font-semibold hover:text-[#4A90E2] transition">
+                                    Read More →
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="flex justify-center items-center gap-2 mt-12">
+                        <a href="#" class="px-4 py-2 rounded-lg glass text-[#1B3E98] hover:bg-[#1B3E98] hover:text-white transition">
+                            <i class="fas fa-chevron-left"></i>
+                        </a>
+                        <a href="#" class="px-4 py-2 rounded-lg glass-strong text-white">1</a>
+                        <a href="#" class="px-4 py-2 rounded-lg glass text-[#1B3E98] hover:bg-[#1B3E98] hover:text-white transition">2</a>
+                        <a href="#" class="px-4 py-2 rounded-lg glass text-[#1B3E98] hover:bg-[#1B3E98] hover:text-white transition">3</a>
+                        <a href="#" class="px-4 py-2 rounded-lg glass text-[#1B3E98] hover:bg-[#1B3E98] hover:text-white transition">
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="lg:col-span-1">
+                    <!-- Search -->
+                    <div class="glass rounded-2xl p-6 mb-8">
+                        <h3 class="text-xl font-heading mb-4 text-[#1B3E98]">Search</h3>
+                        <form class="flex gap-2">
+                            <input type="text" placeholder="Search articles..."
+                                class="flex-1 px-4 py-2 rounded-lg border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#1B3E98] focus:border-transparent">
+                            <button type="submit"
+                                class="px-6 py-2 rounded-lg glass-strong text-white hover:shadow-lg transition">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Categories -->
+                    <div class="glass rounded-2xl p-6 mb-8">
+                        <h3 class="text-xl font-heading mb-4 text-[#1B3E98]">Categories</h3>
+                        <ul class="space-y-3">
+                            <li>
+                                <a href="#" class="flex items-center justify-between text-gray-600 hover:text-[#1B3E98] transition">
+                                    <span>Digital Marketing</span>
+                                    <span class="bg-[#1B3E98]/10 text-[#1B3E98] px-2 py-1 rounded text-xs font-semibold">12</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="flex items-center justify-between text-gray-600 hover:text-[#1B3E98] transition">
+                                    <span>Web Development</span>
+                                    <span class="bg-[#1B3E98]/10 text-[#1B3E98] px-2 py-1 rounded text-xs font-semibold">8</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="flex items-center justify-between text-gray-600 hover:text-[#1B3E98] transition">
+                                    <span>UI/UX Design</span>
+                                    <span class="bg-[#1B3E98]/10 text-[#1B3E98] px-2 py-1 rounded text-xs font-semibold">6</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="flex items-center justify-between text-gray-600 hover:text-[#1B3E98] transition">
+                                    <span>SEO</span>
+                                    <span class="bg-[#1B3E98]/10 text-[#1B3E98] px-2 py-1 rounded text-xs font-semibold">5</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="flex items-center justify-between text-gray-600 hover:text-[#1B3E98] transition">
+                                    <span>Social Media</span>
+                                    <span class="bg-[#1B3E98]/10 text-[#1B3E98] px-2 py-1 rounded text-xs font-semibold">4</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Recent Posts -->
+                    <div class="glass rounded-2xl p-6 mb-8">
+                        <h3 class="text-xl font-heading mb-4 text-[#1B3E98]">Recent Posts</h3>
+                        <div class="space-y-4">
+                            <div class="flex gap-3">
+                                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                    alt="Recent Post" class="w-20 h-20 object-cover rounded-lg">
+                                <div>
+                                    <a href="#" class="text-sm font-semibold text-[#1B3E98] hover:text-[#4A90E2] transition">
+                                        Digital Marketing Trends
+                                    </a>
+                                    <p class="text-xs text-gray-500 mt-1">Jan 15, 2025</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-3">
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                    alt="Recent Post" class="w-20 h-20 object-cover rounded-lg">
+                                <div>
+                                    <a href="#" class="text-sm font-semibold text-[#1B3E98] hover:text-[#4A90E2] transition">
+                                        Responsive Web Design
+                                    </a>
+                                    <p class="text-xs text-gray-500 mt-1">Jan 12, 2025</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-3">
+                                <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                    alt="Recent Post" class="w-20 h-20 object-cover rounded-lg">
+                                <div>
+                                    <a href="#" class="text-sm font-semibold text-[#1B3E98] hover:text-[#4A90E2] transition">
+                                        UI/UX Design Future
+                                    </a>
+                                    <p class="text-xs text-gray-500 mt-1">Jan 10, 2025</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tags -->
+                    <div class="glass rounded-2xl p-6">
+                        <h3 class="text-xl font-heading mb-4 text-[#1B3E98]">Tags</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <a href="#" class="px-3 py-1 rounded-full bg-[#1B3E98]/10 text-[#1B3E98] text-sm hover:bg-[#1B3E98] hover:text-white transition">Marketing</a>
+                            <a href="#" class="px-3 py-1 rounded-full bg-[#1B3E98]/10 text-[#1B3E98] text-sm hover:bg-[#1B3E98] hover:text-white transition">Web Design</a>
+                            <a href="#" class="px-3 py-1 rounded-full bg-[#1B3E98]/10 text-[#1B3E98] text-sm hover:bg-[#1B3E98] hover:text-white transition">SEO</a>
+                            <a href="#" class="px-3 py-1 rounded-full bg-[#1B3E98]/10 text-[#1B3E98] text-sm hover:bg-[#1B3E98] hover:text-white transition">UX</a>
+                            <a href="#" class="px-3 py-1 rounded-full bg-[#1B3E98]/10 text-[#1B3E98] text-sm hover:bg-[#1B3E98] hover:text-white transition">Development</a>
+                            <a href="#" class="px-3 py-1 rounded-full bg-[#1B3E98]/10 text-[#1B3E98] text-sm hover:bg-[#1B3E98] hover:text-white transition">Social Media</a>
+                            <a href="#" class="px-3 py-1 rounded-full bg-[#1B3E98]/10 text-[#1B3E98] text-sm hover:bg-[#1B3E98] hover:text-white transition">Content</a>
+                            <a href="#" class="px-3 py-1 rounded-full bg-[#1B3E98]/10 text-[#1B3E98] text-sm hover:bg-[#1B3E98] hover:text-white transition">Strategy</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-gradient-to-b from-[#e2eaff] to-[#f5faff] text-center">
+        <div class="max-w-2xl mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-heading text-[#1B3E98] mb-4">Stay Updated</h2>
+            <p class="text-gray-600 mb-8 text-base md:text-lg">
+                Subscribe to our newsletter to get the latest blog posts and updates delivered to your inbox.
+            </p>
+            <form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+                <input type="email" placeholder="Enter your email"
+                    class="flex-1 px-6 py-3 rounded-full border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#1B3E98] focus:border-transparent">
+                <button type="submit"
+                    class="px-8 py-3 rounded-full glass-strong text-white font-semibold hover:shadow-lg transition">
+                    Subscribe
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-gray-200 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4 text-gray-900">
+                        <img src="assets/images/logo.png" alt="Iconicpages" class="w-[14rem] h-18">
+                    </div>
+
+                    <div class="flex gap-5 mt-6 justify-center">
+                        <a href="#" class="text-gray-500 hover:text-blue-600 transition" aria-label="Facebook">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M22.676 0H1.326C.593 0 0 .593 0 1.326v21.348C0 23.406.593 24 1.326 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.894-4.788 4.659-4.788 1.325 0 2.463.099 2.794.143v3.24h-1.918c-1.507 0-1.8.717-1.8 1.77v2.319h3.6l-.468 3.622h-3.132V24h6.137C23.407 24 24 23.407 24 22.674V1.326C24 .593 23.407 0 22.676 0z" />
+                            </svg>
+                        </a>
+
+                        <a href="#" class="text-gray-500 hover:text-blue-400 transition" aria-label="Twitter">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M23.954 4.569a10 10 0 01-2.825.775 4.93 4.93 0 002.163-2.724 9.864 9.864 0 01-3.127 1.184A4.918 4.918 0 0016.616 3c-2.737 0-4.958 2.22-4.958 4.957 0 .39.045.765.127 1.124A13.978 13.978 0 011.671 3.15a4.93 4.93 0 001.523 6.604 4.936 4.936 0 01-2.229-.616v.061a4.926 4.926 0 003.946 4.827 4.948 4.948 0 01-2.224.085 4.936 4.936 0 004.604 3.417A9.9 9.9 0 010 19.539a13.94 13.94 0 007.548 2.212c9.057 0 14.009-7.506 14.009-14.009 0-.213-.004-.425-.013-.637A9.935 9.935 0 0024 4.59a9.86 9.86 0 01-2.046.553z" />
+                            </svg>
+                        </a>
+
+                        <a href="#" class="text-gray-500 hover:text-blue-700 transition" aria-label="LinkedIn">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M20.452 20.452H16.9v-5.569c0-1.328-.026-3.037-1.852-3.037-1.854 0-2.138 1.445-2.138 2.939v5.667H9.351V9h3.414v1.561h.046c.478-.9 1.637-1.85 3.372-1.85 3.599 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.919-2.063 2.063-2.063 1.14 0 2.065.925 2.065 2.063 0 1.139-.926 2.065-2.065 2.065zM6.771 20.452H3.903V9h2.868v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.543C0 23.227.792 24 1.771 24h20.453C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z" />
+                            </svg>
+                        </a>
+
+                        <a href="#" class="text-gray-500 hover:text-red-600 transition" aria-label="Pinterest">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 0C5.372 0 0 5.372 0 12a11.99 11.99 0 008.207 11.358c-.112-.962-.214-2.439.044-3.492.234-.99 1.506-6.297 1.506-6.297s-.384-.767-.384-1.9c0-1.776 1.03-3.102 2.311-3.102 1.09 0 1.617.82 1.617 1.802 0 1.098-.699 2.74-1.06 4.262-.303 1.282.64 2.33 1.898 2.33 2.278 0 3.813-2.4 3.813-5.866 0-3.07-2.206-5.216-5.352-5.216-3.648 0-5.793 2.738-5.793 5.57 0 1.11.428 2.301.961 2.947a.386.386 0 01.089.371c-.098.406-.319 1.282-.362 1.461-.057.234-.185.285-.43.171-1.598-.745-2.597-3.084-2.597-4.97 0-4.046 2.942-7.767 8.493-7.767 4.457 0 7.923 3.177 7.923 7.422 0 4.428-2.796 7.997-6.675 7.997-1.305 0-2.532-.676-2.953-1.473l-.803 3.057c-.29 1.103-1.08 2.483-1.608 3.324A12.017 12.017 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z" />
+                            </svg>
+                        </a>
+
+                        <a href="#" class="text-gray-500 hover:text-blue-500 transition" aria-label="Behance">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-6 h-6"
+                                viewBox="0 0 16 16">
+                                <path
+                                    d="M4.654 3c.461 0 .887.035 1.278.14.39.07.711.216.996.391s.497.426.641.747c.14.32.216.711.216 1.137 0 .496-.106.922-.356 1.242-.215.32-.566.606-.997.817.606.176 1.067.496 1.348.922s.461.957.461 1.563c0 .496-.105.922-.285 1.278a2.3 2.3 0 0 1-.782.887c-.32.215-.711.39-1.137.496a5.3 5.3 0 0 1-1.278.176L0 12.803V3zm-.285 3.978c.39 0 .71-.105.957-.285.246-.18.355-.497.355-.887 0-.216-.035-.426-.105-.567a1 1 0 0 0-.32-.355 1.8 1.8 0 0 0-.461-.176c-.176-.035-.356-.035-.567-.035H2.17v2.31c0-.005 2.2-.005 2.2-.005zm.105 4.193c.215 0 .426-.035.606-.07.176-.035.356-.106.496-.216s.25-.215.356-.39c.07-.176.14-.391.14-.641 0-.496-.14-.852-.426-1.102-.285-.215-.676-.32-1.137-.32H2.17v2.734h2.305zm6.858-.035q.428.427 1.278.426c.39 0 .746-.106 1.032-.286q.426-.32.53-.64h1.74c-.286.851-.712 1.457-1.278 1.848-.566.355-1.243.566-2.06.566a4.1 4.1 0 0 1-1.527-.285 2.8 2.8 0 0 1-1.137-.782 2.85 2.85 0 0 1-.712-1.172c-.175-.461-.25-.957-.25-1.528 0-.531.07-1.032.25-1.493.18-.46.426-.852.747-1.207.32-.32.711-.606 1.137-.782a4 4 0 0 1 1.493-.285c.606 0 1.137.105 1.598.355.46.25.817.532 1.102.958.285.39.496.851.641 1.348.07.496.105.996.07 1.563h-5.15c0 .58.21 1.11.496 1.396m2.24-3.732c-.25-.25-.642-.391-1.103-.391-.32 0-.566.07-.781.176s-.356.25-.496.39a.96.96 0 0 0-.25.497c-.036.175-.07.32-.07.46h3.196c-.07-.526-.25-.882-.497-1.132zm-3.127-3.728h3.978v.957h-3.978z" />
+                            </svg>
+                        </a>
+
+                        <a href="#" class="text-gray-500 hover:text-gray-900 transition" aria-label="GitHub">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.18c-3.338.726-4.033-1.416-4.033-1.416-.547-1.385-1.333-1.754-1.333-1.754-1.09-.744.084-.729.084-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.835 2.807 1.304 3.492.998.108-.776.418-1.304.76-1.604-2.665-.304-5.467-1.334-5.467-5.931 0-1.31.469-2.382 1.236-3.221-.124-.303-.535-1.527.117-3.176 0 0 1.008-.322 3.3 1.23a11.49 11.49 0 013.003-.404 11.5 11.5 0 013.003.404c2.291-1.552 3.297-1.23 3.297-1.23.654 1.649.243 2.873.119 3.176.77.839 1.235 1.911 1.235 3.221 0 4.609-2.807 5.625-5.479 5.921.43.372.814 1.102.814 2.222v3.293c0 .322.217.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                            </svg>
+                        </a>
+                    </div>
+
+                </div>
+                <div>
+                    <h4 class="font-heading font-semibold mb-4 text-gray-900">Services</h4>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><a href="services.html" class="hover:text-blue-600 transition">All Services</a></li>
+                        <li><a href="websitecrmdevelopment.html" class="hover:text-blue-600 transition">Website & CRM Development</a></li>
+                        <li><a href="mobileappdevelopment.html" class="hover:text-blue-600 transition">Mobile App Development</a></li>
+                        <li><a href="services.html" class="hover:text-blue-600 transition">Digital Marketing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-heading font-semibold mb-4 text-gray-900">Company</h4>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><a href="about.html" class="hover:text-blue-600 transition">About Us</a></li>
+                        <li><a href="portfolio.html" class="hover:text-blue-600 transition">Portfolio</a></li>
+                        <li><a href="ourclients.html" class="hover:text-blue-600 transition">Our Clients</a></li>
+                        <li><a href="blog.html" class="hover:text-blue-600 transition">Blog</a></li>
+                        <li><a href="contact.html" class="hover:text-blue-600 transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-heading font-semibold mb-4 text-gray-900">Legal</h4>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><a href="termsandconditions.html" class="hover:text-blue-600 transition">Terms & Conditions</a></li>
+                        <li><a href="privacypolicy.html" class="hover:text-blue-600 transition">Privacy Policy</a></li>
+                        <li><a href="cookiepolicy.html" class="hover:text-blue-600 transition">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-heading font-semibold mb-4 text-gray-900">Contact</h4>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>hello@iconicpages.com</li>
+                        <li>+1 (555) 123-4567</li>
+                        <li>123 Digital Ave</li>
+                        <li>New York, NY 10001</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center text-gray-500 text-sm pt-8 border-t border-gray-200">
+                © 2025 ICPG Technologies Pvt. Ltd. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/common.js"></script>
+</body>
+
+</html>
+

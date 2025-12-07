@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions - Iconicpages</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Limelight&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            font-family: 'Comfortaa', sans-serif;
+            box-sizing: border-box;
+        }
+        
+        h1, h2, h3, h4, h5, h6, .font-heading, .font-display {
+            font-family: 'Limelight', cursive;
+            font-weight: 400;
+            letter-spacing: 0.02em;
+            line-height: 1.3;
+        }
+        
+        body {
+            background: #FAFAFA;
+            overflow-x: hidden;
+            color: #1F2937;
+            font-weight: 400;
+            letter-spacing: 0.01em;
+            line-height: 1.6;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        .btn-primary, button, .nav-link, a {
+            font-family: 'Comfortaa', sans-serif;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+        }
+        
+        .glass {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(28px) saturate(200%);
+            -webkit-backdrop-filter: blur(28px) saturate(200%);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+        }
+        
+        .glass-strong {
+            background: rgba(27, 62, 152, 0.9);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #1B3E98 0%, #4A90E2 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .hamburger-line { 
+            transform-origin: center; 
+        }
+        
+        .nav-link {
+            position: relative;
+            display: inline-block;
+            color: #4B5563;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #1B3E98, #4A90E2);
+            transition: width 0.3s ease-out;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .nav-link:hover {
+            color: #1F2937;
+        }
+
+        .terms-section {
+            scroll-margin-top: 100px;
+        }
+        
+        .terms-card {
+            transition: all 0.3s ease;
+        }
+        
+        .terms-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 40px rgba(27, 62, 152, 0.1);
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(27, 62, 152, 0.05) 0%, rgba(74, 144, 226, 0.05) 100%);
+            border-left: 4px solid #1B3E98;
+        }
+    </style>
+</head>
+<body class="antialiased">
+    
+    <!-- Navigation -->
+    <header class="fixed w-full z-50 top-4 left-0 px-4 md:px-8">
+        <nav id="navbar" class="glass rounded-2xl shadow-lg mx-auto max-w-7xl transition-all duration-300 ease-out">
+            <div class="max-w-7xl mx-auto px-4 py-3 md:py-4 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <a href="index.html">
+                        <img src="./assets/images/logo.png" alt="Iconicpages" class="h-10">
+                    </a>
+                </div>
+
+                <ul class="hidden md:flex items-center gap-6 text-sm font-medium">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="flex items-center gap-3">
+                    <a href="contact.html" class="hidden md:inline-flex items-center px-5 py-2 rounded-full glass-strong text-white text-sm font-semibold hover:shadow-lg transition duration-300">Get Started</a>
+
+                    <button id="hamburger" class="md:hidden p-2 rounded-lg glass text-gray-700" aria-label="Toggle menu">
+                        <svg id="hamburger-svg" width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="hamburger-line" d="M4 7H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path class="hamburger-line" d="M4 12H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path class="hamburger-line" d="M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div id="mobileMenu" class="hidden md:hidden">
+                <div class="px-4 pb-6">
+                    <ul class="flex flex-col gap-4 pt-2 text-base font-medium text-gray-700">
+                        <li><a href="index.html" class="block py-2 hover:text-blue-600">Home</a></li>
+                        <li><a href="services.html" class="block py-2 hover:text-blue-600">Services</a></li>
+                        <li><a href="about.html" class="block py-2 hover:text-blue-600">About</a></li>
+                        <li><a href="portfolio.html" class="block py-2 hover:text-blue-600">Portfolio</a></li>
+                        <li><a href="blog.html" class="block py-2 hover:text-blue-600">Blog</a></li>
+                        <li><a href="contact.html" class="block py-2 hover:text-blue-600">Contact</a></li>
+                    </ul>
+                    <div class="mt-4">
+                        <a href="contact.html" class="inline-flex w-full justify-center items-center px-4 py-2 rounded-full glass-strong text-white text-sm font-semibold hover:shadow-lg transition duration-300">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 md:pt-40 pb-12 md:pb-20 bg-gradient-to-br from-blue-50 to-indigo-50">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 text-center">
+            <h1 class="text-4xl md:text-5xl lg:text-7xl font-heading mb-4 md:mb-6 gradient-text">Terms & Conditions</h1>
+            <p class="text-base md:text-xl text-gray-600 max-w-3xl mx-auto px-4">
+                Please read these terms and conditions carefully before using our services. By accessing or using our website and services, you agree to be bound by these terms.
+            </p>
+      
+        </div>
+    </section>
+
+    <!-- Terms & Conditions Content -->
+    <section class="py-12 md:py-20 lg:py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 md:px-6">
+            
+            <!-- Acceptance of Terms -->
+            <div class="terms-section terms-card glass rounded-2xl p-6 md:p-8 mb-8">
+                <h2 class="text-2xl md:text-3xl font-heading mb-4 text-[#1B3E98]">1. Acceptance of Terms</h2>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Welcome to Iconicpages (ICPG Technologies Pvt. Ltd.). These Terms and Conditions govern your use of our website and services. By accessing our website at iconicpages.com or using any of our services, you acknowledge that you have read, understood, and agree to be bound by these terms.
+                </p>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    If you do not agree with any part of these terms, you must not use our website or services. We reserve the right to modify these terms at any time, and your continued use of our services after such modifications constitutes acceptance of the updated terms.
+                </p>
+                <div class="highlight-box p-4 rounded-lg mt-4">
+                    <p class="text-gray-700 text-sm font-semibold">
+                        <i class="fas fa-info-circle text-[#1B3E98] mr-2"></i>
+                        By using our services, you represent that you are at least 18 years old and have the legal capacity to enter into binding contracts.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Use of Website -->
+            <div class="terms-section terms-card glass rounded-2xl p-6 md:p-8 mb-8">
+                <h2 class="text-2xl md:text-3xl font-heading mb-4 text-[#1B3E98]">2. Use of Website & Services</h2>
+                
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">2.1 Permitted Use</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    You may use our website and services for lawful purposes only and in accordance with these terms. You agree to use our services in a manner that:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 mb-4 ml-4">
+                    <li>Complies with all applicable local, national, and international laws and regulations</li>
+                    <li>Does not infringe upon the rights of others</li>
+                    <li>Does not harass, abuse, or harm another person or entity</li>
+                    <li>Does not impersonate any person or entity</li>
+                    <li>Does not interfere with or disrupt our services or servers</li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">2.2 Prohibited Activities</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    You expressly agree not to:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 mb-4 ml-4">
+                    <li>Use automated systems or software to extract data from our website (scraping)</li>
+                    <li>Attempt to gain unauthorized access to any part of our services</li>
+                    <li>Upload viruses, malware, or any other malicious code</li>
+                    <li>Engage in any activity that could damage, disable, or impair our services</li>
+                    <li>Use our services for any illegal or unauthorized purpose</li>
+                    <li>Violate any applicable laws or regulations while using our services</li>
+                    <li>Transmit any unsolicited or unauthorized advertising or promotional material</li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">2.3 Account Responsibility</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    If you create an account with us, you are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account. You must immediately notify us of any unauthorized use of your account or any other breach of security.
+                </p>
+            </div>
+
+            <!-- Intellectual Property Rights -->
+            <div class="terms-section terms-card glass rounded-2xl p-6 md:p-8 mb-8">
+                <h2 class="text-2xl md:text-3xl font-heading mb-4 text-[#1B3E98]">3. Intellectual Property & Content Rights</h2>
+                
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">3.1 Our Content</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    All content on this website, including but not limited to text, graphics, logos, images, audio clips, digital downloads, data compilations, software, designs, and the compilation thereof (collectively, "Content"), is the property of ICPG Technologies Pvt. Ltd. or its content suppliers and is protected by international copyright, trademark, patent, trade secret, and other intellectual property laws.
+                </p>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    The Iconicpages name, logo, and all related names, logos, product and service names, designs, and slogans are trademarks of ICPG Technologies Pvt. Ltd. You may not use such marks without our prior written permission.
+                </p>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">3.2 License to Use</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    We grant you a limited, non-exclusive, non-transferable, revocable license to access and use our website and services for personal or internal business purposes. This license does not include the right to:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 mb-4 ml-4">
+                    <li>Modify, copy, distribute, transmit, display, perform, reproduce, publish, license, create derivative works from, transfer, or sell any Content</li>
+                    <li>Use any Content for commercial purposes without our explicit written consent</li>
+                    <li>Remove any copyright, trademark, or other proprietary notices from any Content</li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">3.3 Client Content & Work Product</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    For services rendered to clients, the following applies:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 mb-4 ml-4">
+                    <li><strong>Upon Full Payment:</strong> Upon receipt of full payment for completed projects, ownership of the final deliverables (website, designs, etc.) transfers to the client</li>
+                    <li><strong>Source Files:</strong> We retain the right to source files, templates, and underlying code frameworks unless otherwise specified in writing</li>
+                    <li><strong>Portfolio Rights:</strong> We reserve the right to showcase completed projects in our portfolio, case studies, and marketing materials unless a non-disclosure agreement states otherwise</li>
+                    <li><strong>Third-Party Components:</strong> Any third-party plugins, libraries, or components remain subject to their respective licenses</li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">3.4 User-Generated Content</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    If you submit, upload, or provide any content to our website (such as comments, testimonials, or feedback), you grant us a worldwide, non-exclusive, royalty-free, perpetual license to use, reproduce, modify, adapt, publish, and display such content for business purposes.
+                </p>
+            </div>
+
+            <!-- Services & Project Terms -->
+            <div class="terms-section terms-card glass rounded-2xl p-6 md:p-8 mb-8">
+                <h2 class="text-2xl md:text-3xl font-heading mb-4 text-[#1B3E98]">4. Service Terms & Project Agreements</h2>
+                
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">4.1 Service Scope</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Our services include web development, branding, digital marketing, UI/UX design, and related digital services. Specific project scope, deliverables, timelines, and pricing will be outlined in individual project proposals or contracts.
+                </p>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">4.2 Project Timelines</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Project timelines are estimates based on the information provided at the time of proposal. Actual timelines may vary depending on:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 mb-4 ml-4">
+                    <li>Timely provision of required content, materials, and feedback from the client</li>
+                    <li>Scope changes or additional feature requests</li>
+                    <li>Technical complexities or third-party dependencies</li>
+                    <li>Force majeure events beyond our reasonable control</li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">4.3 Client Responsibilities</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Clients are responsible for:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 mb-4 ml-4">
+                    <li>Providing accurate and complete information, content, and materials</li>
+                    <li>Responding to requests for feedback and approvals within agreed timeframes</li>
+                    <li>Ensuring they have the legal right to use any content they provide</li>
+                    <li>Making timely payments as per the agreed payment terms</li>
+                    <li>Maintaining their own backups of content and data</li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">4.4 Revisions & Change Requests</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Most projects include a specified number of revision rounds. Additional revisions beyond the agreed scope or substantial changes to project requirements may incur additional charges, which will be communicated and agreed upon before proceeding.
+                </p>
+            </div>
+
+            <!-- Payment Terms -->
+            <div class="terms-section terms-card glass rounded-2xl p-6 md:p-8 mb-8">
+                <h2 class="text-2xl md:text-3xl font-heading mb-4 text-[#1B3E98]">5. Payment Terms</h2>
+                
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">5.1 Pricing & Invoicing</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    All prices are quoted in the currency specified in your invoice and are exclusive of applicable taxes unless otherwise stated. We reserve the right to change our pricing at any time, but price changes will not affect orders already confirmed.
+                </p>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">5.2 Payment Schedule</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Unless otherwise agreed in writing, the following payment structure applies:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 mb-4 ml-4">
+                    <li><strong>Deposit:</strong> 50% upfront payment required to commence work on the project</li>
+                    <li><strong>Milestone Payments:</strong> For larger projects, payments may be structured around specific milestones as outlined in the project agreement</li>
+                    <li><strong>Final Payment:</strong> Remaining balance due upon project completion and before final delivery</li>
+                    <li><strong>Recurring Services:</strong> Monthly or annual subscriptions are billed in advance</li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">5.3 Payment Methods</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    We accept payment via bank transfer, credit/debit cards, PayPal, and other digital payment methods as specified in your invoice. Payment processing is handled securely through third-party payment processors.
+                </p>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">5.4 Late Payments</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Invoices are due within 15 days of the invoice date unless otherwise specified. Late payments may incur:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 mb-4 ml-4">
+                    <li>Late payment fees of 1.5% per month (or the maximum rate permitted by law)</li>
+                    <li>Suspension of work on ongoing projects until payment is received</li>
+                    <li>Suspension of access to services, hosting, or support</li>
+                    <li>Legal action to recover outstanding amounts, with recovery costs borne by the client</li>
+                </ul>
+
+                <div class="highlight-box p-4 rounded-lg mt-4">
+                    <p class="text-gray-700 text-sm font-semibold">
+                        <i class="fas fa-exclamation-triangle text-[#1B3E98] mr-2"></i>
+                        Failure to make payments may result in project termination and forfeiture of payments already made.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Refund & Cancellation Policy -->
+            <div class="terms-section terms-card glass rounded-2xl p-6 md:p-8 mb-8">
+                <h2 class="text-2xl md:text-3xl font-heading mb-4 text-[#1B3E98]">6. Refund & Cancellation Policy</h2>
+                
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">6.1 Project Cancellation by Client</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Clients may cancel projects under the following conditions:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 mb-4 ml-4">
+                    <li><strong>Before Work Commences:</strong> Full refund of deposit minus 10% administrative fee</li>
+                    <li><strong>During Project:</strong> Client will be charged for all work completed up to the cancellation date, plus 25% of remaining project value for opportunity cost</li>
+                    <li><strong>After Delivery:</strong> No refunds once final deliverables are provided and accepted</li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">6.2 Project Cancellation by Us</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    We reserve the right to cancel or suspend projects if:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 mb-4 ml-4">
+                    <li>Client fails to provide necessary materials or feedback for more than 30 days</li>
+                    <li>Client breaches these terms or engages in abusive behavior</li>
+                    <li>Payment obligations are not met</li>
+                    <li>Project requirements involve illegal or unethical activities</li>
+                </ul>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    In such cases, client will receive a refund for any work not yet commenced, minus charges for completed work.
+                </p>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">6.3 Recurring Services & Subscriptions</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    For ongoing services, hosting, or maintenance subscriptions:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 mb-4 ml-4">
+                    <li>Cancellations must be submitted at least 15 days before the next billing cycle</li>
+                    <li>No refunds are provided for partial months or unused portions of prepaid services</li>
+                    <li>Upon cancellation, access to services will continue until the end of the current billing period</li>
+                    <li>Data and content may be deleted 30 days after service termination</li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">6.4 Non-Refundable Items</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    The following are non-refundable:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 mb-4 ml-4">
+                    <li>Third-party costs (domain registrations, hosting, premium plugins, stock assets, etc.)</li>
+                    <li>Custom development work that has been completed and delivered</li>
+                    <li>Consultation fees and discovery phase work</li>
+                    <li>Rush delivery or expedited service fees</li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">6.5 Refund Process</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Approved refunds will be processed within 10-15 business days to the original payment method. Clients must submit refund requests in writing with clear justification. All refund decisions are at our sole discretion and are final.
+                </p>
+            </div>
+
+            <!-- Warranties & Disclaimers -->
+            <div class="terms-section terms-card glass rounded-2xl p-6 md:p-8 mb-8">
+                <h2 class="text-2xl md:text-3xl font-heading mb-4 text-[#1B3E98]">7. Warranties & Disclaimers</h2>
+                
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">7.1 Service Warranties</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    We warrant that services will be performed in a professional and workmanlike manner consistent with industry standards. For a period of 30 days after project delivery, we will fix any defects or errors in our work at no additional charge, provided the issue is reported within this period.
+                </p>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">7.2 Disclaimers</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    EXCEPT AS EXPRESSLY PROVIDED, OUR SERVICES ARE PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 mb-4 ml-4">
+                    <li>Warranties of merchantability or fitness for a particular purpose</li>
+                    <li>That our services will meet your specific requirements</li>
+                    <li>That our services will be uninterrupted, timely, secure, or error-free</li>
+                    <li>That results obtained from using our services will be accurate or reliable</li>
+                    <li>That any third-party software, services, or content will function as expected</li>
+                </ul>
+                <p class="text-gray-600 leading-relaxed">
+                    We do not warrant that the functions contained in our services will meet your requirements or that the operation of our services will be uninterrupted or error-free.
+                </p>
+            </div>
+
+            <!-- Limitation of Liability -->
+            <div class="terms-section terms-card glass rounded-2xl p-6 md:p-8 mb-8">
+                <h2 class="text-2xl md:text-3xl font-heading mb-4 text-[#1B3E98]">8. Limitation of Liability</h2>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL ICPG TECHNOLOGIES PVT. LTD., ITS DIRECTORS, OFFICERS, EMPLOYEES, AGENTS, OR AFFILIATES BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 mb-4 ml-4">
+                    <li>Loss of profits, revenue, data, or use</li>
+                    <li>Business interruption</li>
+                    <li>Loss of goodwill or reputation</li>
+                    <li>Cost of procurement of substitute services</li>
+                    <li>Any other intangible losses</li>
+                </ul>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Our total liability for any claims arising out of or relating to these terms or our services shall not exceed the total amount paid by you to us in the 12 months preceding the event giving rise to the claim, or $1,000, whichever is greater.
+                </p>
+                <p class="text-gray-600 leading-relaxed">
+                    Some jurisdictions do not allow the exclusion or limitation of incidental or consequential damages, so the above limitations may not apply to you. In such cases, our liability will be limited to the maximum extent permitted by law.
+                </p>
+            </div>
+
+            <!-- Indemnification -->
+            <div class="terms-section terms-card glass rounded-2xl p-6 md:p-8 mb-8">
+                <h2 class="text-2xl md:text-3xl font-heading mb-4 text-[#1B3E98]">9. Indemnification</h2>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    You agree to indemnify, defend, and hold harmless ICPG Technologies Pvt. Ltd., its directors, officers, employees, agents, and affiliates from and against any and all claims, damages, obligations, losses, liabilities, costs, debt, and expenses (including but not limited to attorney's fees) arising from:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-600 mb-4 ml-4">
+                    <li>Your use of or access to our website or services</li>
+                    <li>Your violation of these Terms and Conditions</li>
+                    <li>Your violation of any third-party right, including without limitation any copyright, property, or privacy right</li>
+                    <li>Any content you submit, post, transmit, or make available through our services</li>
+                    <li>Your breach of any representation or warranty contained in these terms</li>
+                </ul>
+                <p class="text-gray-600 leading-relaxed">
+                    This indemnification obligation will survive the termination of these terms and your use of our services.
+                </p>
+            </div>
+
+            <!-- Dispute Resolution -->
+            <div class="terms-section terms-card glass rounded-2xl p-6 md:p-8 mb-8">
+                <h2 class="text-2xl md:text-3xl font-heading mb-4 text-[#1B3E98]">10. Dispute Resolution</h2>
+                
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">10.1 Informal Resolution</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Before initiating any formal dispute resolution process, both parties agree to first attempt to resolve any dispute, controversy, or claim arising out of or relating to these terms through good faith negotiations. If the parties are unable to resolve the dispute within 30 days, either party may proceed to formal dispute resolution.
+                </p>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">10.2 Arbitration</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Any dispute, controversy, or claim arising out of or relating to these terms, or the breach, termination, or validity thereof, shall be settled by binding arbitration in accordance with the rules of the applicable arbitration association. The arbitration shall be conducted in the jurisdiction specified in the Governing Law section below.
+                </p>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    The arbitrator's decision shall be final and binding, and judgment upon the award rendered by the arbitrator may be entered in any court having jurisdiction thereof.
+                </p>
+
+                <h3 class="text-xl md:text-2xl font-heading mb-3 text-[#1B3E98] mt-6">10.3 Exceptions</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    Notwithstanding the foregoing, either party may seek injunctive or other equitable relief in any court of competent jurisdiction to protect intellectual property rights or to prevent irreparable harm, without first engaging in the dispute resolution process described above.
+                </p>
+            </div>
+
+            <!-- Governing Law -->
+            <div class="terms-section terms-card glass rounded-2xl p-6 md:p-8 mb-8">
+                <h2 class="text-2xl md:text-3xl font-heading mb-4 text-[#1B3E98]">11. Governing Law & Jurisdiction</h2>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    These Terms and Conditions shall be governed by and construed in accordance with the laws of the jurisdiction in which ICPG Technologies Pvt. Ltd. is incorporated, without regard to its conflict of law provisions.
+                </p>
+                <p class="text-gray-600 leading-relaxed">
+                    Any legal action or proceeding arising under these terms will be brought exclusively in the courts located in the jurisdiction of our principal place of business, and you hereby consent to the personal jurisdiction of such courts.
+                </p>
+            </div>
+
+            <!-- Changes to Terms -->
+            <div class="terms-section terms-card glass rounded-2xl p-6 md:p-8 mb-8">
+                <h2 class="text-2xl md:text-3xl font-heading mb-4 text-[#1B3E98]">12. Changes to Terms</h2>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    We reserve the right, at our sole discretion, to modify or replace these Terms and Conditions at any time. If a revision is material, we will provide at least 30 days' notice prior to any new terms taking effect. What constitutes a material change will be determined at our sole discretion.
+                </p>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    By continuing to access or use our services after any revisions become effective, you agree to be bound by the revised terms. If you do not agree to the new terms, you must stop using our services.
+                </p>
+                <div class="highlight-box p-4 rounded-lg mt-4">
+                    <p class="text-gray-700 text-sm font-semibold">
+                        <i class="fas fa-info-circle text-[#1B3E98] mr-2"></i>
+                        We encourage you to review these Terms and Conditions periodically to stay informed of any updates.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Severability -->
+            <div class="terms-section terms-card glass rounded-2xl p-6 md:p-8 mb-8">
+                <h2 class="text-2xl md:text-3xl font-heading mb-4 text-[#1B3E98]">13. Severability</h2>
+                <p class="text-gray-600 leading-relaxed">
+                    If any provision of these Terms and Conditions is found to be unenforceable or invalid, that provision shall be limited or eliminated to the minimum extent necessary so that these terms shall otherwise remain in full force and effect and enforceable.
+                </p>
+            </div>
+
+            <!-- Entire Agreement -->
+            <div class="terms-section terms-card glass rounded-2xl p-6 md:p-8 mb-8">
+                <h2 class="text-2xl md:text-3xl font-heading mb-4 text-[#1B3E98]">14. Entire Agreement</h2>
+                <p class="text-gray-600 leading-relaxed">
+                    These Terms and Conditions, together with any project-specific agreements or proposals, constitute the entire agreement between you and ICPG Technologies Pvt. Ltd. regarding the use of our website and services, and supersede all prior or contemporaneous communications, proposals, and agreements, whether oral or written.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-gray-200 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4 text-gray-900">
+                        <img src="./assets/images/logo.png" alt="Iconicpages" class="w-[14rem] h-18">
+                    </div>
+                    <p class="text-gray-600 leading-relaxed text-sm">
+                        Iconicpages is a leading web development company that specializes in creating custom websites and web applications.
+                    </p>
+                    <div class="flex gap-5 mt-6 justify-center">
+                        <a href="#" class="text-gray-500 hover:text-blue-600 transition" aria-label="Facebook">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.676 0H1.326C.593 0 0 .593 0 1.326v21.348C0 23.406.593 24 1.326 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.894-4.788 4.659-4.788 1.325 0 2.463.099 2.794.143v3.24h-1.918c-1.507 0-1.8.717-1.8 1.77v2.319h3.6l-.468 3.622h-3.132V24h6.137C23.407 24 24 23.407 24 22.674V1.326C24 .593 23.407 0 22.676 0z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-blue-400 transition" aria-label="Twitter">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.954 4.569a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.691 8.094 4.066 6.13 1.64 3.161a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.061a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.937 4.937 0 004.604 3.417 9.868 9.868 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.054 0 13.999-7.496 13.999-13.986 0-.21 0-.42-.015-.63A9.936 9.936 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-blue-600 transition" aria-label="LinkedIn">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-pink-600 transition" aria-label="Instagram">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-heading font-semibold mb-4 text-gray-900">Quick Links</h4>
+                    <ul class="list-none space-y-2 text-gray-600">
+                        <li><a href="index.html" class="hover:text-blue-600 transition">Home</a></li>
+                        <li><a href="services.html" class="hover:text-blue-600 transition">Services</a></li>
+                        <li><a href="about.html" class="hover:text-blue-600 transition">About</a></li>
+                        <li><a href="portfolio.html" class="hover:text-blue-600 transition">Portfolio</a></li>
+                        <li><a href="blog.html" class="hover:text-blue-600 transition">Blog</a></li>
+                        <li><a href="contact.html" class="hover:text-blue-600 transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-heading font-semibold mb-4 text-gray-900">Legal</h4>
+                    <ul class="list-none space-y-2 text-gray-600">
+                        <li><a href="Terms&Conditions.html" class="hover:text-blue-600 transition">Terms & Conditions</a></li>
+                        <li><a href="pp.html" class="hover:text-blue-600 transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-heading font-semibold mb-4 text-gray-900">Contact Us</h4>
+                    <p class="text-gray-600 leading-relaxed text-sm mb-2">
+                        <i class="fas fa-envelope text-[#1B3E98] mr-2"></i>hello@iconicpages.com
+                    </p>
+                    <p class="text-gray-600 leading-relaxed text-sm mb-2">
+                        <i class="fas fa-phone text-[#1B3E98] mr-2"></i>+1 (555) 123-4567
+                    </p>
+                    <p class="text-gray-600 leading-relaxed text-sm">
+                        <i class="fas fa-map-marker-alt text-[#1B3E98] mr-2"></i>123 Digital Ave, New York, NY 10001
+                    </p>
+                </div>
+            </div>
+            <div class="text-center text-gray-500 text-sm pt-8 border-t border-gray-200">
+                <p>© 2025 ICPG Technologies Pvt. Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/common.js"></script>
+</body>
+</html>
